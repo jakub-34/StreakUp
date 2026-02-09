@@ -1,0 +1,14 @@
+{
+  "presets": ["react-app"],
+  "plugins": [
+    [
+      "i18next-extract",
+      {
+        "locales": ["sk"],
+        "discardOldKeys": true,
+        "outputPath": "public/locales/{{locale}}/{{ns}}.json"
+      }
+    ]
+  ],
+  "ignore": ["**/node_modules", "**/public", "**/dist", "**/build"]
+}

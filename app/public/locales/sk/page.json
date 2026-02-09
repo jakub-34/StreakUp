@@ -1,0 +1,32 @@
+{
+  "achievements": {
+    "description": "Rewards and badges for your best streaks.",
+    "title": "Achievements"
+  },
+  "challenges": {
+    "announcementBanner": {
+      "text": "Join challenges with friends and stay motivated together! 🚀"
+    }
+  },
+  "error": {
+    "description": "Oops, something went wrong.",
+    "title": "Error"
+  },
+  "habit": {
+    "announcementBanner": {
+      "text": "Remember: Missing a day is okay! What matters is getting back on track. Every day is a fresh start. ✨"
+    },
+    "calendar": {
+      "description": "See which days you completed this habit.",
+      "title": "Monthly overview",
+      "unknownHabit": "Habit"
+    }
+  },
+  "profile": {
+    "description": "Your personal profile and settings.",
+    "themeToggle": "Dark mode",
+    "title": "Profile",
+    "signOut": "Sign Out",
+    "unknownUser": "Unknown User"
+  }
+}

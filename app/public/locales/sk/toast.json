@@ -1,0 +1,19 @@
+{
+  "habit": {
+    "create": {
+      "error": "Failed to create habit.",
+      "success": "Nice! Your new habit has been created."
+    }
+  },
+  "challenge": {
+    "create": {
+      "error": "Failed to create challenge.",
+      "success": "Challenge \"{{name}}\" created successfully!"
+    },
+    "join": {
+      "error": "Failed to join challenge.",
+      "success": "Successfully joined the challenge!",
+      "invalidLink": "Invalid challenge link. Please check the link and try again."
+    }
+  }
+}

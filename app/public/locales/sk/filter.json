@@ -1,0 +1,23 @@
+{
+  "habit": {
+    "mode": {
+      "all": "All",
+      "done": "Done",
+      "notDone": "Not done"
+    },
+    "search": {
+      "label": "Search habits",
+      "placeholder": "Type habit name..."
+    }
+  },
+  "challenge": {
+    "mode": {
+      "joined": "Joined",
+      "public": "Public"
+    },
+    "search": {
+      "label": "Search challenges",
+      "placeholder": "Type challenge name..."
+    }
+  }
+}

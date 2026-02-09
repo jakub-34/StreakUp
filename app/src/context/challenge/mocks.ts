@@ -1,0 +1,55 @@
+import { Challenge } from './types';
+
+export const mockChallenges: Challenge[] = [
+  {
+    challengeId: 1,
+    name: '30-Day Morning Exercise',
+    description: 'Complete morning exercises for 30 consecutive days',
+    participantCount: 5,
+    participants: [
+      { userId: 1, name: 'John Doe', completions: 28 },
+      { userId: 2, name: 'Jane Smith', completions: 25 },
+      { userId: 3, name: 'Mike Johnson', completions: 23 },
+      { userId: 4, name: 'Sarah Williams', completions: 20 },
+      { userId: 5, name: 'Tom Brown', completions: 18 },
+    ],
+    habitId: 1,
+    isPublic: true,
+    isJoined: true,
+    createdAt: '2025-01-01T08:00:00Z',
+  },
+  {
+    challengeId: 2,
+    name: 'Read Daily Challenge',
+    description: 'Read at least 30 minutes every day',
+    participantCount: 3,
+    participants: [
+      { userId: 6, name: 'Emily Davis', completions: 15 },
+      { userId: 1, name: 'John Doe', completions: 12 },
+      { userId: 8, name: 'Lisa Anderson', completions: 10 },
+    ],
+    habitId: 3,
+    isPublic: true,
+    isJoined: false,
+    createdAt: '2025-01-05T10:00:00Z',
+  },
+  {
+    challengeId: 3,
+    name: 'Drink Water Challenge',
+    description: 'Drink your water every day',
+    participantCount: 7,
+    participants: [
+      { userId: 9, name: 'Chris Martin', completions: 30 },
+      { userId: 10, name: 'Anna Taylor', completions: 29 },
+      { userId: 11, name: 'James Moore', completions: 27 },
+      { userId: 12, name: 'Patricia Garcia', completions: 25 },
+      { userId: 1, name: 'John Doe', completions: 22 },
+      { userId: 14, name: 'Linda Rodriguez', completions: 20 },
+      { userId: 15, name: 'Michael Lee', completions: 19 },
+    ],
+    habitId: 2,
+    isPublic: false,
+    isJoined: true,
+    createdAt: '2025-01-10T07:00:00Z',
+  },
+];

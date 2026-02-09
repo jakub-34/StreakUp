@@ -1,0 +1,66 @@
+{
+  "cards": {
+    "habit": {
+      "best": "Best",
+      "completedToday": "Completed Today! 🎉",
+      "current": "Current",
+      "days": "days",
+      "done": "Done",
+      "last7Days": "Last 7 days",
+      "markDone": "Mark as done",
+      "rate": "Rate",
+      "showMore": "Show more",
+      "weeklyProgress": "Weekly Progress"
+    }
+  },
+  "header": {
+    "achievements": "Achievements",
+    "challenges": "Challenges",
+    "home": "Habits",
+    "newHabit": "New Habit",
+    "progress": "Progress",
+    "tagline": "Build habits, stay motivated, achieve together"
+  },
+  "modal": {
+    "habit": {
+      "color": "Choose a Color",
+      "description": "Description (optional)",
+      "descriptionPlaceholder": "Why is this habit important to you?",
+      "icon": "Choose an Icon",
+      "name": "Habit Name",
+      "namePlaceholder": "e.g., Morning Exercise",
+      "submit": "Create Habit",
+      "title": "Create a New Habit",
+      "editTitle": "Edit Habit",
+      "save": "Save changes"
+    },
+    "confirmDelete": {
+      "title": "Delete habit",
+      "description": "Are you sure you want to delete this habit? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete"
+    },
+    "challenge": {
+      "description": "Description (optional)",
+      "descriptionPlaceholder": "Why is this challenge important to you?",
+      "name": "Challenge Name",
+      "namePlaceholder": "e.g., Morning Exercise Challenge",
+      "submit": "Create Challenge",
+      "title": "Create a New Challenge",
+      "habit": "Select Habit",
+      "habitPlaceholder": "Choose a habit to create a challenge for...",
+      "visibility": "Visibility",
+      "public": "Public",
+      "private": "Private",
+      "inviteLink": "Invite Link",
+      "visibilityInfo": "Store this link securely to invite others!"
+    }
+  },
+  "newChallengeButton": {
+    "label": "New Challenge"
+  },
+  "joinChallengeButton": {
+    "label": "Join Challenge",
+    "linkPlaceholder": "e.g., https://streakup.app/invite/abc123xyz"
+  }
+}
